@@ -1,0 +1,5 @@
+.vercel
+_originais/
+.claude/
+.env
+.env.*

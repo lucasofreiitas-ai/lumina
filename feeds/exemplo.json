@@ -1,0 +1,69 @@
+{
+  "schema": "lumina.feed/1",
+  "publishedAt": "2026-11-18T12:00:00-03:00",
+  "source": { "id": "exemplo", "name": "Feed de exemplo (DEMONSTRATIVO)" },
+  "events": [
+    {
+      "id": "feed-ev-futuro",
+      "title": "Exemplo de feed · Missa solene",
+      "institutionId": "matriz-carmo",
+      "cityId": "campos-gerais",
+      "dioceseId": "diocese-campanha",
+      "start": "2027-03-19T19:00:00-03:00",
+      "end": "2027-03-19T21:00:00-03:00",
+      "description": "Evento de teste recebido de um feed JSON. Dado demonstrativo.",
+      "demo": true,
+      "updatedAt": "2026-11-18T11:30:00-03:00"
+    },
+    {
+      "id": "feed-ev-futuro-duplicado",
+      "title": "Exemplo de feed · Missa solene",
+      "institutionId": "matriz-carmo",
+      "cityId": "campos-gerais",
+      "dioceseId": "diocese-campanha",
+      "start": "2027-03-19T19:00:00-03:00",
+      "end": "2027-03-19T21:00:00-03:00",
+      "description": "Mesmo evento com outro id: a Lúmina deve unificar (deduplicação).",
+      "demo": true,
+      "updatedAt": "2026-11-18T09:00:00-03:00"
+    },
+    {
+      "id": "feed-ev-vencido",
+      "title": "Exemplo de feed · Evento de 2026 já encerrado",
+      "institutionId": "matriz-carmo",
+      "cityId": "campos-gerais",
+      "dioceseId": "diocese-campanha",
+      "start": "2026-02-01T19:00:00-03:00",
+      "end": "2026-02-01T21:00:00-03:00",
+      "description": "Vencido: não deve aparecer.",
+      "demo": true,
+      "updatedAt": "2026-01-20T10:00:00-03:00"
+    },
+    {
+      "id": "feed-ev-cancelado",
+      "title": "Exemplo de feed · Evento cancelado",
+      "institutionId": "paroquia-carmo",
+      "cityId": "campos-gerais",
+      "dioceseId": "diocese-campanha",
+      "start": "2027-05-10T19:00:00-03:00",
+      "end": "2027-05-10T21:00:00-03:00",
+      "status": "cancelled",
+      "demo": true,
+      "updatedAt": "2026-11-18T11:00:00-03:00"
+    }
+  ],
+  "projects": [
+    {
+      "id": "feed-pj-futuro",
+      "title": "Exemplo de feed · Campanha de inverno",
+      "institutionId": "paroquia-carmo",
+      "cityId": "campos-gerais",
+      "dioceseId": "diocese-campanha",
+      "startsAt": "2027-05-01",
+      "endsAt": "2027-07-31",
+      "description": "Projeto de teste com início futuro, recebido de um feed JSON. Dado demonstrativo.",
+      "demo": true,
+      "updatedAt": "2026-11-18T11:30:00-03:00"
+    }
+  ]
+}
